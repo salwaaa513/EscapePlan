@@ -1,0 +1,202 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #faf7f2;
+    color: #0f172a;
+    font-family: 'Inter', sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background-color: #faf7f2;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420' viewBox='0 0 420 420'%3E%3Cg fill='none' stroke='%23D8D0C2' stroke-width='0.9' stroke-opacity='0.45'%3E%3Cpath d='M-40 90 C 60 30, 140 150, 260 90 S 410 30, 460 90'/%3E%3Cpath d='M-40 130 C 70 70, 150 190, 270 130 S 410 70, 460 130'/%3E%3Cpath d='M-40 230 C 50 180, 160 280, 280 220 S 420 170, 460 230'/%3E%3Cpath d='M-40 285 C 65 235, 175 335, 295 275 S 420 225, 460 285'/%3E%3Cpath d='M-40 365 C 80 315, 190 405, 310 350 S 420 310, 460 365'/%3E%3Cellipse cx='120' cy='210' rx='62' ry='36'/%3E%3Cellipse cx='330' cy='105' rx='48' ry='28'/%3E%3Cellipse cx='310' cy='315' rx='54' ry='30'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 420px 420px;
+    color: #0f172a;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #0f172a;
+  }
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .bg-warm-contour {
+    background-color: #faf7f2;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420' viewBox='0 0 420 420'%3E%3Cg fill='none' stroke='%23D8D0C2' stroke-width='0.9' stroke-opacity='0.45'%3E%3Cpath d='M-40 90 C 60 30, 140 150, 260 90 S 410 30, 460 90'/%3E%3Cpath d='M-40 130 C 70 70, 150 190, 270 130 S 410 70, 460 130'/%3E%3Cpath d='M-40 230 C 50 180, 160 280, 280 220 S 420 170, 460 230'/%3E%3Cpath d='M-40 285 C 65 235, 175 335, 295 275 S 420 225, 460 285'/%3E%3Cpath d='M-40 365 C 80 315, 190 405, 310 350 S 420 310, 460 365'/%3E%3Cellipse cx='120' cy='210' rx='62' ry='36'/%3E%3Cellipse cx='330' cy='105' rx='48' ry='28'/%3E%3Cellipse cx='310' cy='315' rx='54' ry='30'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 420px 420px;
+  }
+
+  @keyframes cityMarquee {
+    0% {
+      transform: translate3d(0, 0, 0);
+    }
+    100% {
+      transform: translate3d(-50%, 0, 0);
+    }
+  }
+
+  .animate-city-marquee {
+    display: flex;
+    width: max-content;
+    animation: cityMarquee 36s linear infinite;
+    will-change: transform;
+  }
+
+  @keyframes mascotFloat {
+    0%,
+    100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-7px);
+    }
+  }
+
+  @keyframes mascotBounce {
+    0%,
+    100% {
+      transform: translateY(0px) scale(1);
+    }
+    30% {
+      transform: translateY(-12px) scale(1.05);
+    }
+    60% {
+      transform: translateY(-3px) scale(0.98);
+    }
+  }
+
+  @keyframes mascotShake {
+    0%,
+    100% {
+      transform: translateX(0px);
+    }
+    20% {
+      transform: translateX(-5px) rotate(-2deg);
+    }
+    40% {
+      transform: translateX(5px) rotate(2deg);
+    }
+    60% {
+      transform: translateX(-4px) rotate(-1.5deg);
+    }
+    80% {
+      transform: translateX(4px) rotate(1.5deg);
+    }
+  }
+
+  .animate-mascot-float {
+    animation: mascotFloat 3.4s ease-in-out infinite;
+  }
+
+  .animate-mascot-bounce {
+    animation: mascotBounce 0.65s ease-in-out 2;
+  }
+
+  .animate-mascot-shake {
+    animation: mascotShake 0.55s ease-in-out 2;
+  }
+
+  @keyframes heroFadeUp {
+    0% {
+      opacity: 0;
+      transform: translateY(16px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0px);
+    }
+  }
+
+  @keyframes kenBurnsSlow {
+    0% {
+      transform: scale(1);
+    }
+    100% {
+      transform: scale(1.05);
+    }
+  }
+
+  @keyframes pillBob {
+    0%,
+    100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-6px);
+    }
+  }
+
+  .animate-hero-fade-up {
+    opacity: 0;
+    animation: heroFadeUp 0.65s ease-out forwards;
+  }
+
+  .animate-ken-burns {
+    animation: kenBurnsSlow 26s ease-in-out infinite alternate;
+    will-change: transform;
+  }
+
+  .animate-pill-bob {
+    animation: pillBob 4.4s ease-in-out infinite;
+    will-change: transform;
+  }
+
+  @keyframes pageEnter {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes drawerSlideIn {
+    from {
+      opacity: 0;
+      transform: translateX(28px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes fadeInSoft {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  .animate-page-enter {
+    animation: pageEnter 320ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  .animate-drawer-slide-in {
+    animation: drawerSlideIn 280ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  .animate-fade-in-soft {
+    animation: fadeInSoft 220ms ease-out forwards;
+  }
+}

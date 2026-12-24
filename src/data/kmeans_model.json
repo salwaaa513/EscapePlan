@@ -1,0 +1,184 @@
+{
+  "model_info": {
+    "algorithm": "K-Means",
+    "k": 8,
+    "scenario": "S1 (Log_Price + Jarak_Pusat_Kota_km + Category OHE)",
+    "ari_stability": 0.931,
+    "total_destinations_full_dataset": 437,
+    "is_sample_data": false
+  },
+  "price_scaler": {
+    "type": "StandardScaler",
+    "mean": 6.644179489054792,
+    "scale": 4.820215933769286
+  },
+  "dist_scaler": {
+    "type": "RobustScaler",
+    "center": 7.564759980763468,
+    "scale": 14.109137327057866
+  },
+  "categories": [
+    "Bahari",
+    "Budaya",
+    "Cagar Alam",
+    "Pusat Perbelanjaan",
+    "Taman Hiburan",
+    "Tempat Ibadah"
+  ],
+  "centroids": [
+    [
+      -1.378399,
+      -0.108241,
+      0.0,
+      0.0,
+      0.326087,
+      0.326087,
+      0.0,
+      0.347826
+    ],
+    [
+      0.562067,
+      0.195578,
+      0.129032,
+      0.0,
+      0.870968,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.524847,
+      1.721584,
+      0.0,
+      0.026316,
+      0.973684,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.726804,
+      0.150161,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.527992,
+      2.463957,
+      0.975,
+      0.0,
+      0.0,
+      0.0,
+      0.025,
+      0.0
+    ],
+    [
+      0.533278,
+      0.015743,
+      0.0,
+      0.985915,
+      0.0,
+      0.0,
+      0.0,
+      0.014085
+    ],
+    [
+      -1.378399,
+      -0.23579,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      -1.378399,
+      -0.089804,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ]
+  ],
+  "cluster_profiles": {
+    "0": {
+      "cluster_id": 0,
+      "name": "Jalan Santai",
+      "description": "46 tempat wisata bergaya Jalan Santai.",
+      "dominant_category": "Tempat Ibadah",
+      "avg_price": 0,
+      "avg_distance_km": 6.04,
+      "count": 46
+    },
+    "1": {
+      "cluster_id": 1,
+      "name": "Alam Dekat Kota",
+      "description": "62 tempat wisata bergaya Alam Dekat Kota.",
+      "dominant_category": "Cagar Alam",
+      "avg_price": 23718,
+      "avg_distance_km": 10.32,
+      "count": 62
+    },
+    "2": {
+      "cluster_id": 2,
+      "name": "Kabur ke Alam",
+      "description": "38 tempat wisata bergaya Kabur ke Alam.",
+      "dominant_category": "Cagar Alam",
+      "avg_price": 31684,
+      "avg_distance_km": 31.86,
+      "count": 38
+    },
+    "3": {
+      "cluster_id": 3,
+      "name": "Taman Rekreasi",
+      "description": "90 tempat wisata bergaya Taman Rekreasi.",
+      "dominant_category": "Taman Hiburan",
+      "avg_price": 52783,
+      "avg_distance_km": 9.68,
+      "count": 90
+    },
+    "4": {
+      "cluster_id": 4,
+      "name": "Pantai & Bahari",
+      "description": "40 tempat wisata bergaya Pantai & Bahari.",
+      "dominant_category": "Bahari",
+      "avg_price": 38225,
+      "avg_distance_km": 42.33,
+      "count": 40
+    },
+    "5": {
+      "cluster_id": 5,
+      "name": "Museum & Sejarah",
+      "description": "71 tempat wisata bergaya Museum & Sejarah.",
+      "dominant_category": "Budaya",
+      "avg_price": 25620,
+      "avg_distance_km": 7.79,
+      "count": 71
+    },
+    "6": {
+      "cluster_id": 6,
+      "name": "Ikon Bersejarah",
+      "description": "46 tempat wisata bergaya Ikon Bersejarah.",
+      "dominant_category": "Budaya",
+      "avg_price": 0,
+      "avg_distance_km": 4.24,
+      "count": 46
+    },
+    "7": {
+      "cluster_id": 7,
+      "name": "Taman Kota",
+      "description": "44 tempat wisata bergaya Taman Kota.",
+      "dominant_category": "Taman Hiburan",
+      "avg_price": 0,
+      "avg_distance_km": 6.3,
+      "count": 44
+    }
+  }
+}
